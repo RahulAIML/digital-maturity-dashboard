@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: digital-maturity-dashboard
+    env: python
+    buildCommand: pip install -r requirements.txt && python data_generator.py
+    startCommand: streamlit run dashboard.py
+    plan: free
